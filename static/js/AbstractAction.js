@@ -16,8 +16,7 @@ odoo.define('gpsmap_street.action', function (require) {
     
     local.streetonline = class_gpsmap.extend({
         contentTemplate: 'gpsmaps_streetonline',   
-        start: function() {
-            alert("start hijo");
+        start: function() {            
             var data = this._super.apply(this, arguments);
             this._initMap();
             this.positions();
